@@ -1,0 +1,13 @@
+{
+  "name": "cashbook-cloud-relay",
+  "version": "1.0.0",
+  "description": "Secure WebSocket Cloud Relay for CashBook App",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.1"
+  }
+}
